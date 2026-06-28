@@ -67,4 +67,14 @@ streamlit run app/main.py
 
 ## Current Status
 
-Phase 1 project setup is in progress. Dataset ingestion and exploration will be added next.
+Phase 1 project setup is complete.
+
+Phase 2 dataset ingestion is complete using the World Bank What a Waste country-level dataset.
+
+The dashboard now includes a dataset explorer and first visual analytics page.
+
+Build the processed analysis dataset:
+
+```bash
+python -m src.build_processed_data
+```

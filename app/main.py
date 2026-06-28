@@ -15,11 +15,11 @@ st.write(
 )
 
 st.info(
-    "Phase 1 is ready: the project structure is set up. Next, we will add the "
-    "dataset and build the first data explorer."
+    "Phase 2 is in progress: the official World Bank waste dataset is loaded, "
+    "and the first analytics charts are available."
 )
 
-st.subheader("What this project will answer")
+st.subheader("What this project will answer?")
 
 st.markdown(
     """
